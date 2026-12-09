@@ -8,7 +8,7 @@ Entry for the make.fun bounty "Four Words, One Room: The Line You Said Out Loud"
 
 ## The line
 
-> In the job interview, with three people watching me: "I only applied because of the salary — sorry, I mean I really admire your team."
+> In the interview, three faces waiting: "I don't want this job, I just— sorry. I mean, I've always admired your team."
 
 ## Run
 
